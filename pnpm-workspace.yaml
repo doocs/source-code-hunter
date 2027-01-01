@@ -15,4 +15,4 @@ overrides:
   picomatch: 4.0.7
   postcss: 8.5.35
   rollup: 4.71.1
-  vite: 8.4.5
+  vite: 8.4.6
